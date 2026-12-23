@@ -45,7 +45,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Bag.cs" />
-    <Compile Include="ChipChainManager.cs" />
+    <Compile Include="ChipManager.cs" />
     <Compile Include="Color.cs" />
     <Compile Include="ColorChip.cs" />
     <Compile Include="ConsoleOutputManager.cs" />

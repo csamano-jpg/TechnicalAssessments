@@ -39,14 +39,14 @@ namespace ChipSecuritySystem
             this.writer.WriteLine();
         }
 
-        public void WriteSolution(IList<ColorChip> chipChain)
+        public void WriteSolution(IList<ColorChip> chipPath)
         {
             this.writer.WriteLine("The longest path to successfully link the Blue and Green markers is:");
 
             this.writer.WriteLine();
             this.writer.Write("Blue");
 
-            foreach (var chip in chipChain)
+            foreach (var chip in chipPath)
             {
                 this.writer.Write(" [{0}, {1}]", chip.StartColor, chip.EndColor);
             }

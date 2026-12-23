@@ -16,8 +16,8 @@ namespace ChipSecuritySystem
             try
             {
                 var generator = new RandomChipGenerator();
-                var bag = new Bag(generator.Generate(20));
-                var manager = new ChipChainManager();
+                var bag = new Bag(generator.Generate(25));
+                var manager = new ChipManager();
 
                 var result = manager.SearchBag(bag.Chips, Color.Blue, Color.Green);
 

@@ -5,10 +5,10 @@ using System.Reflection.Emit;
 namespace ChipSecuritySystem.Tests
 {
     [TestClass]
-    public sealed class ChipChainManagerTests
+    public sealed class ChipManagerTests
     {
         [TestMethod]
-        public void SearchBag_ReturnsValidChain()
+        public void SearchBag_ReturnsValidPath()
         {
             var chips = new List<ColorChip>
             {
@@ -18,7 +18,7 @@ namespace ChipSecuritySystem.Tests
                 new ColorChip(Color.Orange, Color.Purple)
             };
 
-            ChipChainManager manager = new ChipChainManager();
+            ChipManager manager = new ChipManager();
 
             var result = manager.SearchBag(chips, Color.Blue, Color.Green);
 
@@ -32,7 +32,7 @@ namespace ChipSecuritySystem.Tests
         }
 
         [TestMethod]
-        public void SearchBag_ReturnsLongestAvailableChain()
+        public void SearchBag_ReturnsLongestAvailablePath()
         {
             var chips = new List<ColorChip>
             {
@@ -43,7 +43,7 @@ namespace ChipSecuritySystem.Tests
                 new ColorChip(Color.Purple, Color.Green)
             };
 
-            ChipChainManager manager = new ChipChainManager();
+            ChipManager manager = new ChipManager();
 
             var result = manager.SearchBag(chips, Color.Blue, Color.Green);
 
@@ -54,7 +54,7 @@ namespace ChipSecuritySystem.Tests
         }
 
         [TestMethod]
-        public void SearchBag_ReturnsEmptyListWhenNoChainExists()
+        public void SearchBag_ReturnsEmptyListWhenNoPathExists()
         {
             var chips = new List<ColorChip>
             {
@@ -62,7 +62,7 @@ namespace ChipSecuritySystem.Tests
                 new ColorChip(Color.Yellow, Color.Purple)
             };
 
-            ChipChainManager manager = new ChipChainManager();
+            ChipManager manager = new ChipManager();
 
             var result = manager.SearchBag(chips, Color.Blue, Color.Green);
 
@@ -79,7 +79,7 @@ namespace ChipSecuritySystem.Tests
                 new ColorChip(Color.Yellow, Color.Green)
             };
 
-            ChipChainManager manager = new ChipChainManager();
+            ChipManager manager = new ChipManager();
 
             var result = manager.SearchBag(chips, Color.Blue, Color.Green);
 
@@ -103,7 +103,7 @@ namespace ChipSecuritySystem.Tests
                 new ColorChip(Color.Green, Color.Yellow)
             };
 
-            ChipChainManager manager = new ChipChainManager();
+            ChipManager manager = new ChipManager();
 
             var result = manager.SearchBag(chips, Color.Blue, Color.Green);
 
@@ -113,7 +113,7 @@ namespace ChipSecuritySystem.Tests
         [TestMethod]
         public void SearchBag_ThrowsWhenChipsAreNull()
         {
-            ChipChainManager manager = new ChipChainManager();
+            ChipManager manager = new ChipManager();
 
             Assert.ThrowsException<System.ArgumentNullException>(
                 () => manager.SearchBag(null, Color.Blue, Color.Green));

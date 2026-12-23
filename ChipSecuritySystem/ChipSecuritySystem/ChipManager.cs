@@ -9,28 +9,33 @@ using System.Threading.Tasks;
 
 namespace ChipSecuritySystem
 {
-    internal class ChipChainManager
+    internal class ChipManager
     {
-        public ChipChainManager() { }
+        private List<ColorChip> _bestPath = new List<ColorChip>();
+        private Dictionary<Color, List<int>> _chipLookup = new Dictionary<Color, List<int>>();
 
         public IList<ColorChip> SearchBag(IList<ColorChip> chips, Color startMarker, Color endMarker)
         {
             try
             {
+                _bestPath.Clear();
+
                 if (chips == null)
                     throw new ArgumentNullException(nameof(chips), "The chip collection cannot be null");
 
-                // The chip collection must contain at least one chip with a Blue start marker and one chip with a Green end marker.
+                // The chip collection must contain at least one chip with a Blue start marker and one chip with a Green end marker
                 if (!chips.Any(x => x.StartColor == Color.Blue) || !chips.Any(x => x.EndColor == Color.Green))
                     return new List<ColorChip>();
 
-                var bestPath = new List<ColorChip>();
+                LoadChipDictionary(chips);
+
                 var currentPath = new List<ColorChip>();
                 var usedChips = new bool[chips.Count];
+                
 
-                DFS(chips, startMarker, endMarker, usedChips, currentPath, bestPath);
+                DFS(chips, startMarker, endMarker, usedChips, currentPath);
 
-                return bestPath;
+                return _bestPath;
             }
             catch (ArgumentNullException)
             {
@@ -57,35 +62,67 @@ namespace ChipSecuritySystem
          *           
          *  Search will end when all possible paths have been explored        
          */
-        #endregion
-        private void DFS(IList<ColorChip> chips, Color currentColor, Color endColor, bool[] usedChips, List<ColorChip> currentPath, List<ColorChip> bestPath)
+
+        private void DFS(IList<ColorChip> chips, Color currentColor, Color endColor, bool[] usedChips, List<ColorChip> currentPath)
         {
             if (currentColor == endColor)
             {
                 //  Return the longest path
-                if (currentPath.Count > bestPath.Count)
+                if (currentPath.Count > _bestPath.Count)
                 {
-                    bestPath.Clear();
-                    bestPath.AddRange(currentPath);
+                    _bestPath.Clear();
+                    _bestPath.AddRange(currentPath);
                 }
             }
 
-            for (int i = 0; i < chips.Count; i++)
+            // Slight Optimization - Let's prune some branches eailer on
+            int remaining = chips.Count - currentPath.Count;
+
+            if (currentPath.Count + remaining <= _bestPath.Count)
+                return;
+
+            // No chips connect to the current color
+            if (!_chipLookup.TryGetValue(currentColor, out var candidates))
+                return;
+
+            // Only examine chips connected to the current color
+            foreach (int chipIndex in candidates)
             {
-                if (usedChips[i] || chips[i].StartColor != currentColor)
+                if (usedChips[chipIndex])
                     continue;
 
                 // Mark current chip as in use and update the current path
-                usedChips[i] = true;
-                currentPath.Add(chips[i]);
+                usedChips[chipIndex] = true;
+                currentPath.Add(chips[chipIndex]);
 
                 // Check the next color on the chip 
-                DFS(chips, chips[i].EndColor, endColor, usedChips, currentPath, bestPath);
+                ColorChip chip = chips[chipIndex];
+
+                Color nextColor = chip.StartColor == currentColor ? chip.EndColor : chip.StartColor;
+
+                DFS(chips, nextColor, endColor, usedChips, currentPath);
 
                 // Backtrack - Remove the chip after exploring this path
-                usedChips[i] = false;
+                usedChips[chipIndex] = false;
                 currentPath.RemoveAt(currentPath.Count - 1);
             }
         }
+        #endregion
+
+        #region Helpers
+        private void LoadChipDictionary(IList<ColorChip> chips)
+        {
+            // Group chips by both of their colors
+            _chipLookup = chips.SelectMany((chip, index) => new[]
+                {
+                    new { Color = chip.StartColor, Index = index },
+                    new { Color = chip.EndColor, Index = index }
+                })
+                .GroupBy(x => x.Color)
+                .ToDictionary(
+                    group => group.Key,
+                    group => group.Select(x => x.Index).ToList());
+        }
+        #endregion
     }
 }

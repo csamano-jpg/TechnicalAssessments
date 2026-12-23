@@ -8,18 +8,18 @@ namespace ChipSecuritySystem.Tests
     public sealed class ConsoleOutputManagerTests
     {
         [TestMethod]
-        public void WriteSolution_WritesTheChipChain()
+        public void WriteSolution_WritesTheChipPath()
         {
             using (var outputBuffer = new StringWriter())
             {
                 var output = new ConsoleOutputManager(outputBuffer);
-                var chain = new List<ColorChip>
+                var chips = new List<ColorChip>
                 {
                     new ColorChip(Color.Blue, Color.Yellow),
                     new ColorChip(Color.Yellow, Color.Green)
                 };
 
-                output.WriteSolution(chain);
+                output.WriteSolution(chips);
 
                 StringAssert.Contains(outputBuffer.ToString(), "[Blue, Yellow]");
 
