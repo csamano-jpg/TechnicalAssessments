@@ -112,7 +112,7 @@ namespace ChipSecuritySystem
         #region Helpers
         private void LoadChipDictionary(IList<ColorChip> chips)
         {
-            // Group chips by both of their colors
+            // Group chips by their start color
             _chipLookup = chips.Select((chip, index) => new
                              {
                                  Color = chip.StartColor,

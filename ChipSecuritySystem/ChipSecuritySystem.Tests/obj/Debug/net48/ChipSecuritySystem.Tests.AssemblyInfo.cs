@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ChipSecuritySystem.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+243cb3b09b4cff18f8d3279593f1f86bdd88567e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8b4ee43192975746e35c2c8e0255d058a63d00cc")]
 [assembly: System.Reflection.AssemblyProductAttribute("ChipSecuritySystem.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ChipSecuritySystem.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
