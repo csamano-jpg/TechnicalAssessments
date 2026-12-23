@@ -1681,7 +1681,7 @@
       "projectName": "ChipSecuritySystem.Tests",
       "projectPath": "C:\\Users\\Csama\\Source\\Repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem.Tests\\ChipSecuritySystem.Tests.csproj",
       "packagesPath": "C:\\Users\\Csama\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Csama\\Source\\Repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem.Tests\\obj\\",
+      "outputPath": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -32,11 +32,11 @@ namespace ChipSecuritySystem
             int chips = 0;
             do
             {
-                this.writer.WriteLine("Enter number of chips (0-20):");
+                this.writer.WriteLine("Enter number of chips (0-25):");
                 string numChips = Console.ReadLine();
                 int.TryParse(numChips, out chips);
 
-                if (chips < 21)
+                if (chips <= 25)
                     break;
 
             } while (true);
