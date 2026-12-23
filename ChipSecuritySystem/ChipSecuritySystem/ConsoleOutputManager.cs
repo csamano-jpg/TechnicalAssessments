@@ -27,6 +27,23 @@ namespace ChipSecuritySystem
             this.writer.WriteLine(Constants.ErrorMessage);
         }
 
+        public int WriteNumberOfChips()
+        {
+            int chips = 0;
+            do
+            {
+                this.writer.WriteLine("Enter number of chips (0-20):");
+                string numChips = Console.ReadLine();
+                int.TryParse(numChips, out chips);
+
+                if (chips < 21)
+                    break;
+
+            } while (true);
+
+            return chips;
+        }
+
         public void WriteInputChips(IList<ColorChip> chips)
         {
             this.writer.WriteLine("You have been given the following chips:");

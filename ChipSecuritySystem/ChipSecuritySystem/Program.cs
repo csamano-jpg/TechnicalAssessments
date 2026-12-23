@@ -12,11 +12,12 @@ namespace ChipSecuritySystem
         static void Main(string[] args)
         {
             var output = new ConsoleOutputManager();
+            int chips = output.WriteNumberOfChips();
 
             try
             {
                 var generator = new RandomChipGenerator();
-                var bag = new Bag(generator.Generate(25));
+                var bag = new Bag(generator.Generate(chips));
                 var manager = new ChipManager();
 
                 var result = manager.SearchBag(bag.Chips, Color.Blue, Color.Green);

@@ -24,7 +24,7 @@ namespace ChipSecuritySystem
                     throw new ArgumentNullException(nameof(chips), "The chip collection cannot be null");
 
                 // The chip collection must contain at least one chip with a Blue start marker and one chip with a Green end marker
-                if (!chips.Any(x => x.StartColor == Color.Blue) || !chips.Any(x => x.EndColor == Color.Green))
+                if (!chips.Any(x => x.StartColor == Color.Blue) && !chips.Any(x => x.EndColor == Color.Green))
                     return new List<ColorChip>();
 
                 LoadChipDictionary(chips);
@@ -98,7 +98,7 @@ namespace ChipSecuritySystem
                 // Check the next color on the chip 
                 ColorChip chip = chips[chipIndex];
 
-                Color nextColor = chip.StartColor == currentColor ? chip.EndColor : chip.StartColor;
+                Color nextColor = chip.EndColor;
 
                 DFS(chips, nextColor, endColor, usedChips, currentPath);
 
@@ -113,15 +113,15 @@ namespace ChipSecuritySystem
         private void LoadChipDictionary(IList<ColorChip> chips)
         {
             // Group chips by both of their colors
-            _chipLookup = chips.SelectMany((chip, index) => new[]
-                {
-                    new { Color = chip.StartColor, Index = index },
-                    new { Color = chip.EndColor, Index = index }
-                })
-                .GroupBy(x => x.Color)
-                .ToDictionary(
-                    group => group.Key,
-                    group => group.Select(x => x.Index).ToList());
+            _chipLookup = chips.Select((chip, index) => new
+                             {
+                                 Color = chip.StartColor,
+                                 Index = index
+                             })
+                             .GroupBy(x => x.Color)
+                             .ToDictionary(
+                                 group => group.Key,
+                                 group => group.Select(x => x.Index).ToList());
         }
         #endregion
     }
