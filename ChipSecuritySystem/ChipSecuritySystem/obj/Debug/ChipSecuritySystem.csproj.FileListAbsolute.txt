@@ -5,3 +5,11 @@ d:\development\ChipSecuritySystem\ChipSecuritySystem\obj\Debug\ChipSecuritySyste
 d:\development\ChipSecuritySystem\ChipSecuritySystem\obj\Debug\ChipSecuritySystem.csproj.CoreCompileInputs.cache
 d:\development\ChipSecuritySystem\ChipSecuritySystem\obj\Debug\ChipSecuritySystem.exe
 d:\development\ChipSecuritySystem\ChipSecuritySystem\obj\Debug\ChipSecuritySystem.pdb
+C:\Users\Csama\source\repos\TechnicalAssessments\ChipSecuritySystem\ChipSecuritySystem\bin\Debug\ChipSecuritySystem.exe.config
+C:\Users\Csama\source\repos\TechnicalAssessments\ChipSecuritySystem\ChipSecuritySystem\bin\Debug\ChipSecuritySystem.exe
+C:\Users\Csama\source\repos\TechnicalAssessments\ChipSecuritySystem\ChipSecuritySystem\bin\Debug\ChipSecuritySystem.pdb
+C:\Users\Csama\source\repos\TechnicalAssessments\ChipSecuritySystem\ChipSecuritySystem\obj\Debug\ChipSecuritySystem.csproj.AssemblyReference.cache
+C:\Users\Csama\source\repos\TechnicalAssessments\ChipSecuritySystem\ChipSecuritySystem\obj\Debug\ChipSecuritySystem.exe.config
+C:\Users\Csama\source\repos\TechnicalAssessments\ChipSecuritySystem\ChipSecuritySystem\obj\Debug\ChipSecuritySystem.csproj.CoreCompileInputs.cache
+C:\Users\Csama\source\repos\TechnicalAssessments\ChipSecuritySystem\ChipSecuritySystem\obj\Debug\ChipSecuritySystem.exe
+C:\Users\Csama\source\repos\TechnicalAssessments\ChipSecuritySystem\ChipSecuritySystem\obj\Debug\ChipSecuritySystem.pdb

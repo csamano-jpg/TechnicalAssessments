@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|c:\\users\\csama\\source\\repos\\technicalassessments\\chipsecuritysystem\\chipsecuritysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|c:\\users\\csama\\source\\repos\\technicalassessments\\chipsecuritysystem\\chipsecuritysystem\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|solutionrelative:readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E6395B-EF8A-48CE-8711-39688D212B89}|..\\ChipSecuritySystem.Tests\\ChipSecuritySystem.Tests.csproj|c:\\users\\csama\\source\\repos\\technicalassessments\\chipsecuritysystem\\chipsecuritysystem.tests\\randomchipgeneratortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|c:\\users\\csama\\source\\repos\\technicalassessments\\chipsecuritysystem\\chipsecuritysystem\\chipchainmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|solutionrelative:chipchainmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E6395B-EF8A-48CE-8711-39688D212B89}|..\\ChipSecuritySystem.Tests\\ChipSecuritySystem.Tests.csproj|c:\\users\\csama\\source\\repos\\technicalassessments\\chipsecuritysystem\\chipsecuritysystem.tests\\consoleoutputtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E6395B-EF8A-48CE-8711-39688D212B89}|..\\ChipSecuritySystem.Tests\\ChipSecuritySystem.Tests.csproj|c:\\users\\csama\\source\\repos\\technicalassessments\\chipsecuritysystem\\chipsecuritysystem.tests\\chipchainmanagertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|c:\\users\\csama\\source\\repos\\technicalassessments\\chipsecuritysystem\\chipsecuritysystem\\consoleoutputmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|solutionrelative:consoleoutputmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|c:\\users\\csama\\source\\repos\\technicalassessments\\chipsecuritysystem\\chipsecuritysystem\\randomchipgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|solutionrelative:randomchipgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|c:\\users\\csama\\source\\repos\\technicalassessments\\chipsecuritysystem\\chipsecuritysystem\\bag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51C05190-D979-4646-A6FD-FCE1EAD5345D}|ChipSecuritySystem.csproj|solutionrelative:bag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Readme.txt",
+              "DocumentMoniker": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\Readme.txt",
+              "RelativeDocumentMoniker": "Readme.txt",
+              "ToolTip": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\Readme.txt",
+              "RelativeToolTip": "Readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-23T19:36:15.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChipChainManager.cs",
+              "DocumentMoniker": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\ChipChainManager.cs",
+              "RelativeDocumentMoniker": "ChipChainManager.cs",
+              "ToolTip": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\ChipChainManager.cs",
+              "RelativeToolTip": "ChipChainManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:32:43.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RandomChipGeneratorTests.cs",
+              "DocumentMoniker": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem.Tests\\RandomChipGeneratorTests.cs",
+              "RelativeDocumentMoniker": "..\\ChipSecuritySystem.Tests\\RandomChipGeneratorTests.cs",
+              "ToolTip": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem.Tests\\RandomChipGeneratorTests.cs",
+              "RelativeToolTip": "..\\ChipSecuritySystem.Tests\\RandomChipGeneratorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:33:26.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConsoleOutputTests.cs",
+              "DocumentMoniker": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem.Tests\\ConsoleOutputTests.cs",
+              "RelativeDocumentMoniker": "..\\ChipSecuritySystem.Tests\\ConsoleOutputTests.cs",
+              "ToolTip": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem.Tests\\ConsoleOutputTests.cs",
+              "RelativeToolTip": "..\\ChipSecuritySystem.Tests\\ConsoleOutputTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:33:19.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:11:21.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChipChainManagerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem.Tests\\ChipChainManagerTests.cs",
+              "RelativeDocumentMoniker": "..\\ChipSecuritySystem.Tests\\ChipChainManagerTests.cs",
+              "ToolTip": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem.Tests\\ChipChainManagerTests.cs",
+              "RelativeToolTip": "..\\ChipSecuritySystem.Tests\\ChipChainManagerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:32:37.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConsoleOutputManager.cs",
+              "DocumentMoniker": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\ConsoleOutputManager.cs",
+              "RelativeDocumentMoniker": "ConsoleOutputManager.cs",
+              "ToolTip": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\ConsoleOutputManager.cs",
+              "RelativeToolTip": "ConsoleOutputManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:22:30.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RandomChipGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\RandomChipGenerator.cs",
+              "RelativeDocumentMoniker": "RandomChipGenerator.cs",
+              "ToolTip": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\RandomChipGenerator.cs",
+              "RelativeToolTip": "RandomChipGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:20:32.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Bag.cs",
+              "DocumentMoniker": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\Bag.cs",
+              "RelativeDocumentMoniker": "Bag.cs",
+              "ToolTip": "C:\\Users\\Csama\\source\\repos\\TechnicalAssessments\\ChipSecuritySystem\\ChipSecuritySystem\\Bag.cs",
+              "RelativeToolTip": "Bag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:12:04.462Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

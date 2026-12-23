@@ -44,11 +44,15 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Bag.cs" />
+    <Compile Include="ChipChainManager.cs" />
     <Compile Include="Color.cs" />
     <Compile Include="ColorChip.cs" />
+    <Compile Include="ConsoleOutputManager.cs" />
     <Compile Include="Constants.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RandomChipGenerator.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
